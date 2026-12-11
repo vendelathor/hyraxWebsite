@@ -1,0 +1,40 @@
+/* Hyrax page styling */
+.hyrax-hero {
+  padding: 2.5rem clamp(1.25rem, 4vw, 3rem);
+  margin: 0 0 2rem 0;
+  border-radius: 1.1rem;
+  color: #fff;
+  background: linear-gradient(125deg, #254b3a, #65845b 58%, #b18b55);
+}
+.hyrax-hero h1 {
+  color: #fff;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  margin: 0.15rem 0 0.75rem;
+}
+.hyrax-hero .eyebrow {
+  letter-spacing: .16em;
+  font-size: .75rem;
+  font-weight: 700;
+  opacity: .85;
+}
+.hyrax-hero .hero-lede {
+  max-width: 48rem;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+.hyrax-card {
+  padding: 1rem 1.35rem;
+  margin: 1rem 0;
+  border: 1px solid rgba(90, 110, 80, .25);
+  border-left: 5px solid #718b5c;
+  border-radius: .65rem;
+  background: rgba(120, 140, 100, .07);
+}
+.hyrax-card h3 {
+  margin-top: .2rem;
+}
+.hyrax-card p:last-child {
+  margin-bottom: .2rem;
+}

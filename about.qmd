@@ -1,0 +1,101 @@
+---
+title: "Hyraxes"
+subtitle: "Small mammals with a surprisingly ancient family tree"
+---
+
+<div class="hyrax-hero">
+  <p class="eyebrow">WILDLIFE • AFRICA & THE MIDDLE EAST</p>
+  <h1>Meet the hyrax</h1>
+  <p class="hero-lede">They may look like guinea pigs, but hyraxes belong to an ancient mammal lineage whose living relatives include elephants and manatees.</p>
+</div>
+
+## At a glance
+
+Hyraxes are small, plant-eating mammals in the order **Hyracoidea**. They are sometimes called *dassies*. Most species live in sub-Saharan Africa, while the rock hyrax also occurs in parts of the Middle East.
+
+| Feature | Overview |
+|---|---|
+| Animal group | Mammals |
+| Order | Hyracoidea |
+| Diet | Mostly leaves, grasses, and other vegetation |
+| Typical habitats | Rocky hillsides, cliffs, woodlands, and forests |
+| Social life | Varies by species; rock hyraxes often live in colonies |
+| Distinctive adaptations | Gripping foot pads, specialized teeth, and sun-basking behavior |
+
+## What kinds of hyraxes are there?
+
+Living hyraxes are grouped into three genera. They are commonly described in three broad types:
+
+::: {.hyrax-card}
+### Rock hyrax
+*Procavia capensis*
+
+The rock hyrax lives among boulders, cliffs, and rocky outcrops. It is a strong climber and often gathers in social colonies. Individuals use calls to warn one another about danger.
+:::
+
+::: {.hyrax-card}
+### Tree hyraxes
+*Dendrohyrax* species
+
+Tree hyraxes live in wooded and forest habitats and spend much of their time in trees. They are mainly nocturnal. Their loud, far-carrying calls can sound surprisingly eerie at night.
+:::
+
+::: {.hyrax-card}
+### Yellow-spotted rock hyrax
+*Heterohyrax brucei*
+
+This species also lives in rocky habitats. It has a noticeable yellowish glandular patch on its back and is often found in social groups. It may share rocky areas with rock hyraxes.
+:::
+
+## The surprising elephant connection
+
+One of the most remarkable things about hyraxes is their evolutionary history. Although their size and appearance might suggest a rodent, hyraxes are not rodents.
+
+Hyraxes belong to a larger African-origin mammal group called **Afrotheria**. This group also includes elephants, manatees, dugongs, aardvarks, elephant shrews, and golden moles. These animals look very different today, but genetic and anatomical evidence shows that they share a distant common ancestor.
+
+Hyraxes are especially closely related to elephants and the aquatic mammals known as sirenians (manatees and dugongs). They are not miniature elephants; they are a distinct branch of this ancient family tree.
+
+## Built for rocks, trees, and changing temperatures
+
+### Grippy feet
+
+Rock hyraxes have broad, rubbery foot pads that help them grip uneven rock surfaces. The pads are kept moist, improving traction as the animals climb.
+
+### Sun-warming behavior
+
+Hyraxes often bask in the sun, especially after emerging from shelter in the morning. Sun-basking helps them warm up, and individuals may huddle together when conditions are cold.
+
+### Specialized teeth and digestion
+
+Hyraxes have distinctive front teeth, including large upper incisors that continue to grow. Their digestive systems are adapted to a plant-based diet, allowing them to make use of fibrous vegetation.
+
+## Social lives and communication
+
+Rock hyraxes are notably social. Groups may include adult females, young, and a dominant male. Their behavior can include:
+
+- **Alarm calls:** Hyraxes give warning calls when they detect potential predators.
+- **Sentinel behavior:** Some individuals watch for danger while others feed.
+- **Grooming:** Social grooming helps maintain bonds between group members.
+- **Group living:** Living together can help individuals detect threats and find safety among rocky shelters.
+
+Tree hyraxes are generally more solitary and nocturnal than rock hyraxes, and are famous for their loud vocalizations.
+
+## What eats a hyrax?
+
+Hyraxes are prey for a range of predators, depending on where they live. These can include eagles and other large birds of prey, leopards, snakes, and other carnivores. Their warning calls and ability to retreat into rock crevices or sheltered spaces help them avoid danger.
+
+## Why hyraxes matter
+
+Hyraxes are part of the food web in the habitats where they live. By eating vegetation, they influence local plant communities; as prey, they provide food for predators. Their droppings also return nutrients to the environment.
+
+## Quick facts
+
+- A hyrax is not a rodent, even though it may look like one.
+- Its closest living relatives include elephants and manatees.
+- Rock hyraxes are skilled climbers with specialized gripping foot pads.
+- Tree hyraxes are known for loud nighttime calls.
+- Many rock hyraxes spend time basking together in the sun.
+
+## Source and attribution
+
+**Content prepared with assistance from ChatGPT (OpenAI), 1 December 2026.** This page is an AI-assisted educational overview, not a primary zoological reference. Scientific names and natural-history details should be checked against authoritative zoological references for formal academic use.
